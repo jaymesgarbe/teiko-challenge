@@ -2,21 +2,42 @@
 
 Interactive dashboard analyzing immune cell populations from a clinical trial dataset.
 
-## Setup & Running
+---
+
+## 🚀 Quickstart — GitHub Codespaces (Recommended)
+
+No local setup needed. Everything runs in the browser.
+
+1. Click the green **`<> Code`** button on the GitHub repo page
+2. Select **Codespaces → Create codespace on main**
+3. Wait ~1 minute for the environment to build — dependencies are installed and the database is loaded automatically via `postCreateCommand`
+4. In the terminal, run:
+   ```bash
+   python app.py
+   ```
+5. Codespaces will prompt you to **Open in Browser** for port `8050` — click it to open the dashboard
+
+> The devcontainer is configured to auto-forward port 8050 and open the browser when the app starts.
+
+---
+
+## 💻 Local Setup
 
 ```bash
-# Install dependencies
-pip install pandas plotly dash scipy
+# Clone the repo
+git clone https://github.com/YOUR_USERNAME/loblaw-bio.git
+cd loblaw-bio
 
-# Load data into SQLite (creates cell_counts.db)
+# Install dependencies
+pip install -r requirements.txt
+
+# Initialize the database and load data
 python load_data.py
 
-# Launch dashboard
+# Launch the dashboard
 python app.py
 # Open http://localhost:8050
 ```
-
-> **GitHub Codespaces**: Forward port 8050. The app auto-initializes the DB on first run.
 
 ## Database Schema
 
